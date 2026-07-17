@@ -71,8 +71,8 @@ ${JSON.stringify(discourse, null, 2)}`;
           'anthropic-version': '2023-06-01',
         },
         body: JSON.stringify({
-          model: 'claude-sonnet-4-20250514',
-          max_tokens: 1500,
+          model: 'claude-sonnet-5',
+          max_tokens: 3000,
           messages: [{ role: 'user', content: prompt }],
         }),
       });
@@ -102,8 +102,8 @@ ${JSON.stringify(discourse, null, 2)}`;
         'anthropic-version': '2023-06-01',
       },
       body: JSON.stringify({
-        model: 'claude-sonnet-4-20250514',
-        max_tokens: 4000,
+        model: 'claude-sonnet-5',
+        max_tokens: 8000,
         system: systemPrompt,
         messages: [{ role: 'user', content: userPrompt }],
       }),
