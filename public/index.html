@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 20261220 The Agora v 02.01-a -->
+<!-- 20261220 The Agora v 02.02-a -->
 <html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
@@ -44,22 +44,22 @@
     }
 
     [data-theme="light"] {
-      --bg:            #F4F1EA;
-      --bg-surface:    #FBF9F4;
-      --bg-raised:     #EEE9DD;
-      --bg-hover:      #E9E3D5;
+      --bg:            #ffffff;
+      --bg-surface:    #f6f3ec;
+      --bg-raised:     #efeadf;
+      --bg-hover:      #e9e3d5;
       --border:        #d4ccc0;
       --border-light:  #c4baa8;
 
       --text-primary:   #2a2520;
       --text-secondary: #3a3028;
-      --text-muted:     #6f6657;
-      --text-label:     #7d6645;
+      --text-muted:     #655c4e;
+      --text-label:     #765f3e;
 
       --amber:         #7a5c18;
       --amber-bright:  #8a6520;
       --amber-dim:     #c9a04e;
-      --amber-glow:    rgba(201,160,78,0.12);
+      --amber-glow:    rgba(201,160,78,0.14);
       --amber-link:    #7a5c18;
 
       --rose:          #9b3b2f;
@@ -86,7 +86,7 @@
       background: var(--bg);
       color: var(--text-primary);
       font-family: Georgia, 'Times New Roman', serif;
-      line-height: 1.7;
+      line-height: 1.8;
       min-height: 100vh;
       transition: background 0.25s ease, color 0.25s ease;
     }
@@ -184,7 +184,7 @@
       border: 1px solid var(--border);
       color: var(--text-label);
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.7rem;
+      font-size: 0.81rem;
       letter-spacing: 0.1em;
       text-transform: uppercase;
       padding: 6px 12px;
@@ -211,7 +211,7 @@
 
     .tab-btn {
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.68rem;
+      font-size: 0.79rem;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--text-secondary);
@@ -239,7 +239,7 @@
 
     .intro p {
       color: var(--text-secondary);
-      font-size: 0.95rem;
+      font-size: 1.02rem;
       margin-bottom: 14px;
       max-width: 640px;
     }
@@ -266,9 +266,9 @@
     ============================================================ */
     .section-label {
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.65rem;
+      font-size: 0.76rem;
       font-weight: 400;
-      letter-spacing: 0.2em;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--amber);
       margin-bottom: 20px;
@@ -294,7 +294,7 @@
       padding: 14px 18px;
       color: var(--text-primary);
       font-family: Georgia, 'Times New Roman', serif;
-      font-size: 0.95rem;
+      font-size: 1.02rem;
       line-height: 1.65;
       resize: vertical;
       min-height: 100px;
@@ -316,7 +316,7 @@
       bottom: 10px;
       right: 12px;
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.62rem;
+      font-size: 0.73rem;
       color: var(--text-muted);
     }
 
@@ -328,7 +328,7 @@
       border: 1px solid var(--amber-dim);
       color: var(--amber);
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.72rem;
+      font-size: 0.83rem;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       padding: 11px 26px;
@@ -359,7 +359,7 @@
     @keyframes spin { to { transform: rotate(360deg); } }
 
     .rate-note {
-      font-size: 0.78rem;
+      font-size: 0.9rem;
       color: var(--text-muted);
       margin-top: 10px;
       font-style: italic;
@@ -374,7 +374,7 @@
       border-radius: 4px;
       padding: 12px 16px;
       color: var(--rose);
-      font-size: 0.88rem;
+      font-size: 1rem;
       margin-top: 14px;
     }
 
@@ -403,7 +403,7 @@
 
     .discourse-framing {
       color: var(--text-secondary);
-      font-size: 0.93rem;
+      font-size: 1.02rem;
       margin-bottom: 32px;
       font-style: italic;
       border-left: 2px solid var(--amber-dim);
@@ -417,9 +417,9 @@
 
     .discourse-section-title {
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.65rem;
+      font-size: 0.76rem;
       font-weight: 400;
-      letter-spacing: 0.2em;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--amber);
       margin-bottom: 14px;
@@ -429,7 +429,7 @@
 
     .section-descriptor {
       color: var(--text-secondary);
-      font-size: 0.82rem;
+      font-size: 0.94rem;
       font-style: italic;
       line-height: 1.6;
       margin: -4px 0 14px;
@@ -437,7 +437,7 @@
 
     .tag-note {
       color: var(--text-secondary);
-      font-size: 0.74rem;
+      font-size: 0.9rem;
       font-style: italic;
       line-height: 1.55;
       margin-top: 10px;
@@ -465,7 +465,7 @@
 
     .perspective-position {
       color: var(--text-primary);
-      font-size: 0.9rem;
+      font-size: 1.02rem;
       margin-bottom: 14px;
       line-height: 1.65;
     }
@@ -476,8 +476,8 @@
 
     .perspective-detail-label {
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.62rem;
-      letter-spacing: 0.15em;
+      font-size: 0.73rem;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--text-label);
       margin-bottom: 4px;
@@ -485,7 +485,7 @@
 
     .perspective-detail-text {
       color: var(--text-secondary);
-      font-size: 0.88rem;
+      font-size: 1rem;
       line-height: 1.65;
     }
 
@@ -498,7 +498,7 @@
 
     .principle-tag {
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.58rem;
+      font-size: 0.72rem;
       letter-spacing: 0.06em;
       padding: 3px 7px;
       border-radius: 2px;
@@ -526,7 +526,7 @@
 
     .principle-tag {
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.58rem;
+      font-size: 0.72rem;
       letter-spacing: 0.06em;
       padding: 3px 7px;
       border-radius: 2px;
@@ -585,7 +585,7 @@
     }
 
     .principle-tooltip-desc {
-      font-size: 0.82rem;
+      font-size: 0.94rem;
       color: var(--text-secondary);
       line-height: 1.55;
     }
@@ -620,7 +620,7 @@
       border: 1px solid var(--border-light);
       color: var(--text-secondary);
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.65rem;
+      font-size: 0.76rem;
       letter-spacing: 0.1em;
       padding: 7px 14px;
       border-radius: 3px;
@@ -645,7 +645,7 @@
 
     .confrontation-between {
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.65rem;
+      font-size: 0.76rem;
       letter-spacing: 0.1em;
       color: var(--rose);
       margin-bottom: 7px;
@@ -653,14 +653,14 @@
 
     .confrontation-clash {
       color: var(--text-primary);
-      font-size: 0.9rem;
+      font-size: 1.02rem;
       margin-bottom: 7px;
       line-height: 1.65;
     }
 
     .confrontation-exposes {
       color: var(--text-secondary);
-      font-size: 0.86rem;
+      font-size: 0.98rem;
       font-style: italic;
       line-height: 1.65;
     }
@@ -668,7 +668,7 @@
     /* Unresolved tensions */
     .tension-item {
       color: var(--text-secondary);
-      font-size: 0.9rem;
+      font-size: 1.02rem;
       padding: 10px 0;
       border-bottom: 1px solid var(--border);
       line-height: 1.65;
@@ -679,7 +679,7 @@
     .tension-item::before {
       content: '◆ ';
       color: var(--chaos);
-      font-size: 0.65rem;
+      font-size: 0.9rem;
     }
 
     /* Principles under pressure */
@@ -701,7 +701,7 @@
 
     .pressure-text {
       color: var(--text-secondary);
-      font-size: 0.88rem;
+      font-size: 1rem;
       line-height: 1.65;
     }
 
@@ -716,7 +716,7 @@
 
     .synthesis-text {
       color: var(--text-primary);
-      font-size: 0.93rem;
+      font-size: 1.02rem;
       line-height: 1.8;
     }
 
@@ -744,7 +744,7 @@
     }
 
     .early-plain-note {
-      font-size: 0.82rem;
+      font-size: 0.94rem;
       color: var(--text-muted);
       font-style: italic;
       white-space: nowrap;
@@ -760,8 +760,8 @@
 
     .where-next-title {
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.65rem;
-      letter-spacing: 0.2em;
+      font-size: 0.76rem;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--amber);
       margin-bottom: 16px;
@@ -806,7 +806,7 @@
 
     .where-next-link-desc {
       display: block;
-      font-size: 0.78rem;
+      font-size: 0.9rem;
       color: var(--text-secondary);
       line-height: 1.55;
     }
@@ -830,8 +830,8 @@
 
     .plain-english-title {
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.65rem;
-      letter-spacing: 0.2em;
+      font-size: 0.76rem;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--amber);
     }
@@ -841,7 +841,7 @@
       border: none;
       color: var(--text-muted);
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.6rem;
+      font-size: 0.72rem;
       letter-spacing: 0.1em;
       text-transform: uppercase;
       cursor: pointer;
@@ -861,7 +861,7 @@
 
     .plain-english-body p {
       color: var(--text-primary);
-      font-size: 0.95rem;
+      font-size: 1.02rem;
       line-height: 1.8;
       margin-bottom: 14px;
     }
@@ -878,7 +878,7 @@
       padding: 32px;
       color: var(--text-muted);
       font-style: italic;
-      font-size: 0.88rem;
+      font-size: 1rem;
     }
 
     .plain-btn {
@@ -886,7 +886,7 @@
       border: 1px solid var(--border-light);
       color: var(--text-secondary);
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.62rem;
+      font-size: 0.73rem;
       letter-spacing: 0.08em;
       padding: 7px 14px;
       border-radius: 3px;
@@ -906,7 +906,7 @@
       border: 1px solid var(--border);
       color: var(--text-secondary);
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.65rem;
+      font-size: 0.76rem;
       letter-spacing: 0.1em;
       padding: 7px 14px;
       border-radius: 3px;
@@ -951,7 +951,7 @@
 
     .example-card-desc {
       color: var(--text-muted);
-      font-size: 0.82rem;
+      font-size: 0.94rem;
     }
 
     /* ============================================================
@@ -978,7 +978,7 @@
 
     .principle-number {
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.62rem;
+      font-size: 0.73rem;
       color: var(--amber);
       min-width: 22px;
       padding-top: 3px;
@@ -987,13 +987,13 @@
     .principle-name {
       font-weight: 700;
       color: var(--text-primary);
-      font-size: 0.9rem;
+      font-size: 1.02rem;
       margin-bottom: 2px;
     }
 
     .principle-desc {
       color: var(--text-secondary);
-      font-size: 0.82rem;
+      font-size: 0.94rem;
       line-height: 1.6;
     }
 
@@ -1018,7 +1018,7 @@
     .loading-discourse p {
       color: var(--text-muted);
       font-style: italic;
-      font-size: 0.88rem;
+      font-size: 1rem;
     }
 
     /* ============================================================
@@ -1031,7 +1031,7 @@
     }
 
     footer p {
-      font-size: 0.78rem;
+      font-size: 0.9rem;
       color: var(--text-muted);
     }
 
@@ -1053,7 +1053,7 @@
       background: var(--bg-raised);
       border: 1px solid var(--border-light);
       color: var(--text-primary);
-      font-size: 0.82rem;
+      font-size: 0.94rem;
       padding: 9px 18px;
       border-radius: 4px;
       z-index: 1000;
@@ -1068,8 +1068,8 @@
     ============================================================ */
     .settings-group-label {
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.62rem;
-      letter-spacing: 0.18em;
+      font-size: 0.73rem;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--amber);
       margin-bottom: 14px;
@@ -1093,21 +1093,21 @@
     .settings-row-info { flex: 1; }
 
     .settings-row-name {
-      font-size: 0.9rem;
+      font-size: 1.02rem;
       color: var(--text-primary);
       font-weight: 700;
       margin-bottom: 3px;
     }
 
     .settings-row-desc {
-      font-size: 0.8rem;
+      font-size: 0.92rem;
       color: var(--text-secondary);
       line-height: 1.5;
     }
 
     .settings-row-badge {
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.58rem;
+      font-size: 0.72rem;
       letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--amber-dim);
@@ -1122,7 +1122,7 @@
       border: 1px solid var(--border);
       color: var(--text-secondary);
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.68rem;
+      font-size: 0.79rem;
       letter-spacing: 0.1em;
       text-transform: uppercase;
       padding: 7px 14px;
@@ -1145,7 +1145,7 @@
       .discourse-title { font-size: 1.4rem; }
       header { padding: 32px 0 28px; flex-direction: column; align-items: flex-start; gap: 16px; }
       .header-controls { align-self: flex-end; }
-      .tab-btn { padding: 10px 12px; font-size: 0.6rem; }
+      .tab-btn { padding: 10px 12px; font-size: 0.72rem; }
       .perspective { padding: 16px; }
       .synthesis { padding: 18px; }
     }
@@ -1161,7 +1161,7 @@
       gap: 12px;
       padding: 20px 0 0;
       font-family: 'Courier New', Courier, monospace;
-      font-size: 0.66rem;
+      font-size: 0.77rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
     }
@@ -1184,7 +1184,7 @@
     .fig-hero { max-width: 440px; margin-top: 30px; }
     .fig-round { max-width: 330px; margin-top: 30px; }
     .fig-ring { max-width: 430px; margin-bottom: 30px; }
-    .fig figcaption { font-size: 0.82rem; font-style: italic; color: var(--text-muted); line-height: 1.5; margin-top: 10px; }
+    .fig figcaption { font-size: 0.94rem; font-style: italic; color: var(--text-muted); line-height: 1.5; margin-top: 10px; }
     /* The drawings' paper is white: multiply lets it take the page's colour. In the dark theme they are inverted and screened. */
     img.art { display: block; width: 100%; height: auto; mix-blend-mode: multiply; }
     [data-theme="dark"] img.art { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; opacity: 0.8; }
@@ -1208,17 +1208,85 @@
     .toast { opacity: 0; transition: transform 0.3s ease, opacity 0.3s ease; }
     .toast.visible { opacity: 1; }
 
-    .footer-links { margin-bottom: 10px; font-family: 'Courier New', Courier, monospace; font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; }
+    .footer-links { margin-bottom: 10px; font-family: 'Courier New', Courier, monospace; font-size: 0.77rem; letter-spacing: 0.14em; text-transform: uppercase; }
     .footer-links a + a { margin-left: 20px; }
 
     @media (max-width: 600px) {
       .site-title { font-size: 1.9rem; }
-      .site-bar { font-size: 0.6rem; letter-spacing: 0.1em; }
+      .site-bar { font-size: 0.72rem; letter-spacing: 0.1em; }
       .site-bar span a + a { margin-left: 12px; }
       .tab-nav { flex-wrap: wrap; }
       .fig-hero { margin-top: 22px; }
     }
     @media (prefers-reduced-motion: reduce) { .principle-row.flash { animation: none; } }
+
+    /* ============================================================
+       READABILITY AND WIDTH (v 02.02-a)
+       Text sizes above were raised throughout: running text about 1rem in Georgia, labels no smaller than 0.72rem.
+    ============================================================ */
+    .container { max-width: 1120px; padding: 0 32px; }
+    .intro p, .principle-desc, .perspective-detail-text, .pressure-text, .tension-item, .where-next-link-desc,
+    .example-card-desc, .settings-row-desc, .section-descriptor { line-height: 1.75; }
+    [data-theme="light"] .intro p, [data-theme="light"] .perspective-detail-text, [data-theme="light"] .pressure-text,
+    [data-theme="light"] .tension-item, [data-theme="light"] .principle-desc, [data-theme="light"] .confrontation-exposes { color: var(--text-secondary); }
+    .section-descriptor { font-style: normal; max-width: 52em; }
+    .discourse-title, .discourse-framing { max-width: 46em; }
+    .confrontation-exposes { font-style: normal; margin-top: 12px; }
+    .confrontation-exposes::before { content: 'What each exposes'; display: block; font-family: 'Courier New', Courier, monospace; font-size: 0.73rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-label); margin-bottom: 4px; }
+    .topic-input { min-height: 120px; }
+    .principle-number { font-size: 0.8rem; min-width: 30px; padding-top: 4px; }
+    #tab-principles .principles-section > p, .examples-section > p, #tab-settings .intro { max-width: 46em; }
+    .intro p { max-width: 46em; }
+
+    .grid-2 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .grid-2 > * { margin-bottom: 0; }
+    .grid-2.grid-tight { gap: 0 40px; }
+    .fig-round { max-width: 300px; }
+
+    /* the ring's marks */
+    .ring-node circle.f { fill: #c9a04e; opacity: 0; pointer-events: none; }
+    .ring-node circle.s { fill: none; stroke: var(--rose); stroke-width: 0; pointer-events: none; }
+    .ring-node.inv-1 circle.f { opacity: 0.3; }
+    .ring-node.inv-2 circle.f { opacity: 0.55; }
+    .ring-node.inv-3 circle.f { opacity: 0.8; }
+    .ring-node.str-1 circle.s { stroke-width: 5; }
+    .ring-node.str-2 circle.s { stroke-width: 8; }
+    .ring-node.str-3 circle.s { stroke-width: 11; }
+    .ring-marked .ring-node:not([class*="inv-"]):not([class*="str-"]) { opacity: 0.4; }
+    .ring-mini .ring-node text { font-size: 40px; }
+    .ring-play { display: flex; flex-direction: column; gap: 18px; align-items: center; background: var(--bg-surface); border: 1px solid var(--border); border-radius: 4px; padding: 22px; }
+    .ring-play-fig { width: 100%; max-width: 300px; flex: none; }
+    .ring-play .ring-node circle.o { fill: var(--bg-surface); }
+    .ring-play-key { flex: 1; min-width: 0; align-self: stretch; }
+    .ring-key-line { display: flex; gap: 10px; align-items: flex-start; font-size: 0.96rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 8px; }
+    .ring-sw { width: 20px; height: 20px; flex: none; margin-top: 3px; }
+    .ring-sw .sw-fill { fill: #c9a04e; opacity: 0.6; }
+    .ring-sw .sw-line { fill: none; stroke: var(--text-primary); stroke-width: 1.4; }
+    .ring-sw .sw-ring { fill: none; stroke: var(--rose); stroke-width: 3.2; }
+    .ring-play-key .perspective-detail-label { margin-top: 14px; }
+    .ring-key-note { font-size: 0.9rem; font-style: italic; color: var(--text-muted); margin-top: 14px; }
+    .ring-cap-marked { display: block; margin-top: 8px; font-style: normal; color: var(--text-secondary); }
+    .ring-clear { font: inherit; font-size: 0.9rem; background: none; border: none; padding: 0; color: var(--amber); text-decoration: underline; cursor: pointer; }
+
+    .about-side > div { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); }
+
+    @media (min-width: 960px) {
+      .enter-top { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 56px; align-items: center; padding-top: 12px; }
+      .enter-top .intro { order: 1; }
+      .enter-top .fig-hero { order: 2; max-width: none; margin: 0; }
+      .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+      .synthesis-text, .plain-english-body { column-count: 2; column-gap: 48px; }
+      .plain-english-body p { break-inside: avoid; }
+      .principles-layout { display: grid; grid-template-columns: 400px minmax(0, 1fr); gap: 56px; align-items: start; }
+      .principles-layout .fig-ring { position: sticky; top: 24px; max-width: none; margin: 0; }
+      .ring-play { flex-direction: row; gap: 36px; padding: 26px 30px; }
+      .ring-play-fig { width: 300px; }
+      .about-cols { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 64px; align-items: start; }
+      .about-side > div:first-child { margin-top: 0; padding-top: 0; border-top: none; }
+    }
+    @media (max-width: 600px) {
+      .container { padding: 0 20px; }
+    }
   </style>
 </head>
 <body>
@@ -1261,11 +1329,13 @@
 
   <!-- TAB: ENTER -->
   <div id="tab-enter" class="tab-content">
-    <figure class="fig fig-hero"><img class="art" src="img/agora-stoa.webp" width="800" height="600" alt="Ink sketch of a classical stoa with small groups of people seated on its steps, talking."></figure>
-    <div class="intro">
-      <p>The Agora is a tool for thinking about things that resist easy answers. You bring a question, a claim, a policy, a belief — anything contested — and the Agora generates a structured discourse where competing perspectives genuinely contend with each other.</p>
-      <p>This is not "both sides" journalism. The Agora assembles a set of <strong>named voices</strong> — each representing a distinct position on your topic, argued at full strength. Names like <em>The Infrastructure Realist</em> or <em>The Humanitarian Universalist</em> are positions, not people. Each argues its <strong>strongest case</strong>, exposes weaknesses in the others, and identifies where fundamental principles collide. The goal is not resolution. The goal is <strong>clarity about what the real disagreements actually are</strong>.</p>
-      <p>The discourse is shaped by <strong>eleven philosophical principles</strong> — a framework for examining how we think, not what to think.</p>
+    <div class="enter-top">
+      <figure class="fig fig-hero"><img class="art" src="img/agora-stoa.webp" width="800" height="600" alt="Ink sketch of a classical stoa with small groups of people seated on its steps, talking."></figure>
+      <div class="intro">
+        <p>The Agora is a tool for thinking about things that resist easy answers. You bring a question, a claim, a policy, a belief — anything contested — and the Agora generates a structured discourse where competing perspectives genuinely contend with each other.</p>
+        <p>This is not "both sides" journalism. The Agora assembles a set of <strong>named voices</strong> — each representing a distinct position on your topic, argued at full strength. Names like <em>The Infrastructure Realist</em> or <em>The Humanitarian Universalist</em> are positions, not people. Each argues its <strong>strongest case</strong>, exposes weaknesses in the others, and identifies where fundamental principles collide. The goal is not resolution. The goal is <strong>clarity about what the real disagreements actually are</strong>.</p>
+        <p>The discourse is shaped by <strong>eleven philosophical principles</strong> — a framework for examining how we think, not what to think.</p>
+      </div>
     </div>
 
     <div class="input-section">
@@ -1297,7 +1367,7 @@
     <figure class="fig fig-round"><img class="art" src="img/agora-in-the-round.webp" width="760" height="799" alt="Ink sketch of a circular theatre seen from above, with arcs crossing its open centre." loading="lazy"></figure>
     <div class="examples-section">
       <div class="section-label">Pre-generated discourses</div>
-      <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:22px;">These demonstrate what the Agora produces. Click to expand.</p>
+      <p style="color:var(--text-secondary); font-size:1.02rem; margin-bottom:22px;">These demonstrate what the Agora produces. Click to expand.</p>
       <div id="exampleCards"></div>
     </div>
   </div>
@@ -1306,69 +1376,14 @@
   <div id="tab-principles" class="tab-content" style="display:none">
     <div class="principles-section">
       <div class="section-label">The Eleven Principles</div>
-      <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:22px; line-height:1.7;">The Agora's discourse is shaped by a framework of eleven principles, governed by a meta-principle of <strong style="color:var(--text-primary)">Preparedness to Be Wrong</strong>. These are not rules for what to believe — they are lenses for examining <em>how</em> we think. Each discourse identifies which principles are invoked, which are under strain, and which are placed under pressure by the topic at hand.</p>
-      <figure class="fig fig-ring">
-<svg class="ring-svg" viewBox="40 40 920 920" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="The eleven principles around the meta-principle">
-<defs>
-<filter id="ag-wob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2" xChannelSelector="R" yChannelSelector="G"/></filter>
-<filter id="ag-wash" x="-40%" y="-40%" width="180%" height="180%"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="80" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="4"/></filter>
-<filter id="ag-wash3" x="-40%" y="-40%" width="180%" height="180%"><feTurbulence type="fractalNoise" baseFrequency="0.01" numOctaves="2" seed="31" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="74" xChannelSelector="G" yChannelSelector="R" result="d"/><feGaussianBlur in="d" stdDeviation="4"/></filter>
-</defs>
-<g class="ring-wash">
-<circle class="w-stone" cx="566.1" cy="274.8" r="74.3" filter="url(#ag-wash)"/>
-<circle class="w-stone" cx="687.3" cy="337.7" r="72.2" filter="url(#ag-wash3)"/>
-<circle class="w-amber" cx="733.8" cy="466.4" r="74.9" filter="url(#ag-wash)"/>
-<circle class="w-amber" cx="706.6" cy="594.4" r="73.3" filter="url(#ag-wash3)"/>
-<circle class="w-amber" cx="629.6" cy="701.6" r="79.4" filter="url(#ag-wash)"/>
-<circle class="w-stone" cx="500.0" cy="724.6" r="68.7" filter="url(#ag-wash3)"/>
-<circle class="w-amber" cx="378.6" cy="688.9" r="79.8" filter="url(#ag-wash)"/>
-<circle class="w-stone" cx="280.4" cy="600.3" r="62.9" filter="url(#ag-wash3)"/>
-<circle class="w-stone" cx="253.0" cy="464.5" r="83.2" filter="url(#ag-wash)"/>
-<circle class="w-stone" cx="318.4" cy="342.6" r="75.5" filter="url(#ag-wash3)"/>
-<circle class="w-stone" cx="436.2" cy="282.8" r="62.3" filter="url(#ag-wash)"/>
-</g>
-<g class="ring-ink" filter="url(#ag-wob)" fill="none" stroke="currentColor" stroke-linecap="round">
-<line x1="500.0" y1="112.0" x2="793.2" y2="754.1" stroke-width="1.5" opacity="0.8"/>
-<line x1="709.8" y1="173.6" x2="609.3" y2="872.3" stroke-width="1.5" opacity="0.8"/>
-<line x1="852.9" y1="338.8" x2="390.7" y2="872.3" stroke-width="1.5" opacity="0.8"/>
-<line x1="884.1" y1="555.2" x2="206.8" y2="754.1" stroke-width="1.5" opacity="0.8"/>
-<line x1="793.2" y1="754.1" x2="115.9" y2="555.2" stroke-width="1.5" opacity="0.8"/>
-<line x1="609.3" y1="872.3" x2="147.1" y2="338.8" stroke-width="1.5" opacity="0.8"/>
-<line x1="390.7" y1="872.3" x2="290.2" y2="173.6" stroke-width="1.5" opacity="0.8"/>
-<line x1="206.8" y1="754.1" x2="500.0" y2="112.0" stroke-width="1.5" opacity="0.8"/>
-<line x1="115.9" y1="555.2" x2="709.8" y2="173.6" stroke-width="1.5" opacity="0.8"/>
-<line x1="147.1" y1="338.8" x2="852.9" y2="338.8" stroke-width="1.5" opacity="0.8"/>
-<line x1="290.2" y1="173.6" x2="884.1" y2="555.2" stroke-width="1.5" opacity="0.8"/>
-<line x1="500.0" y1="112.0" x2="884.1" y2="555.2" stroke-width="1.2" stroke-dasharray="9 8" opacity="0.6"/>
-<line x1="709.8" y1="173.6" x2="793.2" y2="754.1" stroke-width="1.2" stroke-dasharray="9 8" opacity="0.6"/>
-<line x1="852.9" y1="338.8" x2="609.3" y2="872.3" stroke-width="1.2" stroke-dasharray="9 8" opacity="0.6"/>
-<line x1="884.1" y1="555.2" x2="390.7" y2="872.3" stroke-width="1.2" stroke-dasharray="9 8" opacity="0.6"/>
-<line x1="793.2" y1="754.1" x2="206.8" y2="754.1" stroke-width="1.2" stroke-dasharray="9 8" opacity="0.6"/>
-<line x1="609.3" y1="872.3" x2="115.9" y2="555.2" stroke-width="1.2" stroke-dasharray="9 8" opacity="0.6"/>
-<line x1="390.7" y1="872.3" x2="147.1" y2="338.8" stroke-width="1.2" stroke-dasharray="9 8" opacity="0.6"/>
-<line x1="206.8" y1="754.1" x2="290.2" y2="173.6" stroke-width="1.2" stroke-dasharray="9 8" opacity="0.6"/>
-<line x1="115.9" y1="555.2" x2="500.0" y2="112.0" stroke-width="1.2" stroke-dasharray="9 8" opacity="0.6"/>
-<line x1="147.1" y1="338.8" x2="709.8" y2="173.6" stroke-width="1.2" stroke-dasharray="9 8" opacity="0.6"/>
-<line x1="290.2" y1="173.6" x2="852.9" y2="338.8" stroke-width="1.2" stroke-dasharray="9 8" opacity="0.6"/>
-<circle cx="500" cy="500" r="388" stroke-width="2.6"/>
-<circle cx="500" cy="500" r="401" stroke-width="0.9" opacity="0.45" stroke-dasharray="120 26 60 40"/>
-</g>
-<g class="ring-node" role="link" tabindex="0" aria-label="The meta-principle: Preparedness to Be Wrong" onclick="focusPrinciple('M')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusPrinciple('M')}"><title>The meta-principle: Preparedness to Be Wrong</title><circle class="o" cx="500.0" cy="500.0" r="74"/></g>
-<g class="ring-node" role="link" tabindex="0" aria-label="01 Time and Presence" onclick="focusPrinciple('01')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusPrinciple('01')}"><title>01 Time and Presence</title><circle class="o" cx="500.0" cy="112.0" r="46"/><circle class="i" cx="500.0" cy="112.0" r="38"/><text x="500.0" y="122.5" text-anchor="middle">01</text></g>
-<g class="ring-node" role="link" tabindex="0" aria-label="02 Reflective Capacity" onclick="focusPrinciple('02')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusPrinciple('02')}"><title>02 Reflective Capacity</title><circle class="o" cx="709.8" cy="173.6" r="46"/><circle class="i" cx="709.8" cy="173.6" r="38"/><text x="709.8" y="184.1" text-anchor="middle">02</text></g>
-<g class="ring-node" role="link" tabindex="0" aria-label="03 Wilful Dismissal" onclick="focusPrinciple('03')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusPrinciple('03')}"><title>03 Wilful Dismissal</title><circle class="o" cx="852.9" cy="338.8" r="46"/><circle class="i" cx="852.9" cy="338.8" r="38"/><text x="852.9" y="349.3" text-anchor="middle">03</text></g>
-<g class="ring-node" role="link" tabindex="0" aria-label="04 Number and Measurement" onclick="focusPrinciple('04')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusPrinciple('04')}"><title>04 Number and Measurement</title><circle class="o" cx="884.1" cy="555.2" r="46"/><circle class="i" cx="884.1" cy="555.2" r="38"/><text x="884.1" y="565.7" text-anchor="middle">04</text></g>
-<g class="ring-node" role="link" tabindex="0" aria-label="05 Action" onclick="focusPrinciple('05')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusPrinciple('05')}"><title>05 Action</title><circle class="o" cx="793.2" cy="754.1" r="46"/><circle class="i" cx="793.2" cy="754.1" r="38"/><text x="793.2" y="764.6" text-anchor="middle">05</text></g>
-<g class="ring-node" role="link" tabindex="0" aria-label="06 The Pause" onclick="focusPrinciple('06')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusPrinciple('06')}"><title>06 The Pause</title><circle class="o" cx="609.3" cy="872.3" r="46"/><circle class="i" cx="609.3" cy="872.3" r="38"/><text x="609.3" y="882.8" text-anchor="middle">06</text></g>
-<g class="ring-node" role="link" tabindex="0" aria-label="07 Philosophical Veto" onclick="focusPrinciple('07')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusPrinciple('07')}"><title>07 Philosophical Veto</title><circle class="o" cx="390.7" cy="872.3" r="46"/><circle class="i" cx="390.7" cy="872.3" r="38"/><text x="390.7" y="882.8" text-anchor="middle">07</text></g>
-<g class="ring-node" role="link" tabindex="0" aria-label="08 Belief Sovereignty" onclick="focusPrinciple('08')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusPrinciple('08')}"><title>08 Belief Sovereignty</title><circle class="o" cx="206.8" cy="754.1" r="46"/><circle class="i" cx="206.8" cy="754.1" r="38"/><text x="206.8" y="764.6" text-anchor="middle">08</text></g>
-<g class="ring-node" role="link" tabindex="0" aria-label="09 Disinterested God Stance" onclick="focusPrinciple('09')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusPrinciple('09')}"><title>09 Disinterested God Stance</title><circle class="o" cx="115.9" cy="555.2" r="46"/><circle class="i" cx="115.9" cy="555.2" r="38"/><text x="115.9" y="565.7" text-anchor="middle">09</text></g>
-<g class="ring-node" role="link" tabindex="0" aria-label="10 Übermensch" onclick="focusPrinciple('10')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusPrinciple('10')}"><title>10 Übermensch</title><circle class="o" cx="147.1" cy="338.8" r="46"/><circle class="i" cx="147.1" cy="338.8" r="38"/><text x="147.1" y="349.3" text-anchor="middle">10</text></g>
-<g class="ring-node" role="link" tabindex="0" aria-label="11 Repeat" onclick="focusPrinciple('11')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();focusPrinciple('11')}"><title>11 Repeat</title><circle class="o" cx="290.2" cy="173.6" r="46"/><circle class="i" cx="290.2" cy="173.6" r="38"/><text x="290.2" y="184.1" text-anchor="middle">11</text></g>
-</svg>
-        <figcaption>Eleven principles around an open centre, which is the meta-principle. Select a number to read it.</figcaption>
-      </figure>
-      <div class="principles-grid" id="principlesGrid"></div>
+      <p style="color:var(--text-secondary); font-size:1.02rem; margin-bottom:22px; line-height:1.7;">The Agora's discourse is shaped by a framework of eleven principles, governed by a meta-principle of <strong style="color:var(--text-primary)">Preparedness to Be Wrong</strong>. These are not rules for what to believe — they are lenses for examining <em>how</em> we think. Each discourse identifies which principles are invoked, which are under strain, and which are placed under pressure by the topic at hand.</p>
+      <div class="principles-layout">
+        <figure class="fig fig-ring">
+          <div id="principlesRing"></div>
+          <figcaption id="principlesRingCap"></figcaption>
+        </figure>
+        <div class="principles-grid" id="principlesGrid"></div>
+      </div>
     </div>
   </div>
 
@@ -1376,6 +1391,7 @@
   <div id="tab-about" class="tab-content" style="display:none">
     <div class="intro" style="padding-top:32px;">
       <div class="section-label">About the Agora</div>
+      <div class="about-cols"><div class="about-main">
       <p>The Agora is a project of <a href="https://stillthinking.org">stillthinking.org</a>, an independent space for philosophical inquiry and structured analytical frameworks.</p>
       <p>The name draws from the ancient Greek ἀγορά — the public square where citizens gathered to debate, trade, and contest ideas. The original agora was not a place of consensus. It was a place where competing visions of the good life were forced into contact with one another.</p>
       <p>Every person who holds a view on a contested issue experiences public discourse the same way: as insufficiently attentive to their own life, their own experience, their own legitimate stake in the outcome. This is not a failure of character. It is the structural reality of public debate — any discussion aimed at a large issue will, by necessity, sit at a distance from individual experience of it. But when that distance becomes a canyon, when people consistently cannot find themselves or their concerns reflected in how their society talks about things that affect them, something important breaks down. People stop engaging. They retreat into silos that confirm what they already believe. The debate gets louder and narrower at the same time.</p>
@@ -1384,13 +1400,15 @@
       <p>The eleven principles that shape each discourse were developed over many years through sustained reflection, real-world application, and honest confrontation with their own limitations. They are not presented as universal truths but as tools — structured ways of interrogating how we think, not prescriptions for what to conclude. <a href="https://stillthinking.org/principles" target="_blank">Read the full framework →</a></p>
       <p>The discourse engine is powered by AI. This is deliberate. AI can simulate perspectives without ego, tribal loyalty, or fear of social consequence. It can argue positions it doesn't hold with full force. It can identify the principle conflicts that human debaters often avoid because they are uncomfortable. The AI is a tool in service of the framework — not a replacement for human judgement, and not a source of answers. Every discourse the Agora generates ends not with a verdict but with what remains genuinely unresolved. That is the point.</p>
       <p><strong>The Agora does not tell you what to think. It shows you what you'd need to accept — and what you'd need to give up — to hold any given position consistently.</strong></p>
-      <p style="margin-top:24px; color:var(--text-secondary); font-size:0.82rem;">Built by a financial planner and philosophical framework developer in Perth, Western Australia. Because the best thinking often comes from people whose day job is something else entirely.</p>
+      <p style="margin-top:24px; color:var(--text-secondary); font-size:0.94rem;">Built by a financial planner and philosophical framework developer in Perth, Western Australia. Because the best thinking often comes from people whose day job is something else entirely.</p>
 
-      <div style="margin-top:40px; padding-top:28px; border-top:1px solid var(--border);">
+      </div><aside class="about-side">
+      <div style="">
         <div class="section-label">Version</div>
-        <p style="font-family:'Courier New',Courier,monospace; font-size:0.8rem; color:var(--text-secondary);">The Agora <span id="versionDisplay"></span></p>
-        <p style="font-size:0.82rem; color:var(--text-secondary); margin-top:8px;">Framework: StillThinking Philosophical Principles v2.0 — eleven principles governed by the meta-principle of Preparedness to Be Wrong.</p>
-        <div style="margin-top:12px; font-size:0.78rem; color:var(--text-muted);">
+        <p style="font-family:'Courier New',Courier,monospace; font-size:0.91rem; color:var(--text-secondary);">The Agora <span id="versionDisplay"></span></p>
+        <p style="font-size:0.94rem; color:var(--text-secondary); margin-top:8px;">Framework: StillThinking Philosophical Principles v2.0 — eleven principles governed by the meta-principle of Preparedness to Be Wrong.</p>
+        <div style="margin-top:12px; font-size:0.9rem; color:var(--text-muted);">
+          <div style="margin-bottom:4px;">2.2.0 — Larger, darker text on a white page; wider layout on a computer screen; the ring now shows which principles each discourse invokes and strains.</div>
           <div style="margin-bottom:4px;">2.1.0 — Brought into the stillthinking.org design: paper palette by default, the site's typefaces, drawings, and the eleven-point ring on the Principles tab.</div>
           <div style="margin-bottom:4px;">2.0.1 — Initial public release. Theme toggle, plain English summary, direct API integration.</div>
         </div>
@@ -1398,11 +1416,12 @@
 
       <div style="margin-top:32px; padding-top:28px; border-top:1px solid var(--border);">
         <div class="section-label">Copyright &amp; Use</div>
-        <p style="font-size:0.88rem; color:var(--text-secondary);">The <strong style="color:var(--text-primary)">StillThinking framework</strong> — including the eleven principles, the meta-principle of Preparedness to Be Wrong, and the broader philosophical architecture — is original intellectual work developed by Michael O'Hara over many years. It is the property of StillThinking.org and is not to be reproduced, adapted, commercialised, or published in any form without written permission.</p>
-        <p style="font-size:0.88rem; color:var(--text-secondary);">The <strong style="color:var(--text-primary)">Agora tool</strong> is an expression of that framework. You are welcome to use it freely for personal reflection, research, and education. You are not welcome to fork, replicate, or commercialise this tool or the framework it embodies.</p>
-        <p style="font-size:0.88rem; color:var(--text-secondary);">Discourse output generated through this tool belongs to you. The framework and the tool do not.</p>
-        <p style="margin-top:12px; font-size:0.78rem; color:var(--text-muted);">© Michael O'Hara / StillThinking.org. All rights reserved.</p>
+        <p style="font-size:1rem; color:var(--text-secondary);">The <strong style="color:var(--text-primary)">StillThinking framework</strong> — including the eleven principles, the meta-principle of Preparedness to Be Wrong, and the broader philosophical architecture — is original intellectual work developed by Michael O'Hara over many years. It is the property of StillThinking.org and is not to be reproduced, adapted, commercialised, or published in any form without written permission.</p>
+        <p style="font-size:1rem; color:var(--text-secondary);">The <strong style="color:var(--text-primary)">Agora tool</strong> is an expression of that framework. You are welcome to use it freely for personal reflection, research, and education. You are not welcome to fork, replicate, or commercialise this tool or the framework it embodies.</p>
+        <p style="font-size:1rem; color:var(--text-secondary);">Discourse output generated through this tool belongs to you. The framework and the tool do not.</p>
+        <p style="margin-top:12px; font-size:0.9rem; color:var(--text-muted);">© Michael O'Hara / StillThinking.org. All rights reserved.</p>
       </div>
+      </aside></div>
     </div>
   </div>
 
@@ -1410,7 +1429,7 @@
   <div id="tab-settings" class="tab-content" style="display:none">
     <div class="intro" style="padding-top:32px;">
       <div class="section-label">Settings</div>
-      <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:28px;">Settings for the Agora. More options will appear here as the tool develops.</p>
+      <p style="color:var(--text-secondary); font-size:1.02rem; margin-bottom:28px;">Settings for the Agora. More options will appear here as the tool develops.</p>
 
       <div class="settings-group">
         <div class="settings-group-label">Appearance</div>
@@ -1452,7 +1471,7 @@
 
       <div class="settings-group" style="margin-top:32px;">
         <div class="settings-group-label">About this build</div>
-        <div style="font-family:'Courier New',Courier,monospace; font-size:0.75rem; color:var(--text-muted); line-height:1.9;">
+        <div style="font-family:'Courier New',Courier,monospace; font-size:0.86rem; color:var(--text-muted); line-height:1.9;">
           <div>Version: <span style="color:var(--text-secondary)" id="versionDisplaySettings"></span></div>
           <div>Framework: StillThinking v2.0</div>
           <div>Engine: Anthropic Claude</div>
@@ -1479,7 +1498,7 @@
 // ============================================================
 // VERSION
 // ============================================================
-const VERSION = '2.1.0';
+const VERSION = '2.2.0';
 function initVersion() {
   ['versionDisplay','versionDisplaySettings'].forEach(id => {
     const el = document.getElementById(id);
@@ -1736,6 +1755,99 @@ function renderPrinciples() {
   `).join('');
 }
 
+// ============================================================
+// THE RING
+// Eleven principles around the meta-principle. Drawn here once and used twice:
+// large on the Principles tab, small inside each discourse, where it is marked
+// with the principles that discourse's perspectives invoke and strain.
+// ============================================================
+const RING_WASH = [[566.1,274.8,74.3,"s",0],[687.3,337.7,72.2,"s",1],[733.8,466.4,74.9,"a",0],[706.6,594.4,73.3,"a",1],[629.6,701.6,79.4,"a",0],[500.0,724.6,68.7,"s",1],[378.6,688.9,79.8,"a",0],[280.4,600.3,62.9,"s",1],[253.0,464.5,83.2,"s",0],[318.4,342.6,75.5,"s",1],[436.2,282.8,62.3,"s",0]];
+const _pk = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, 'and').replace(/[^a-z]/g, '').replace(/^the/, '');
+let _PNUM = null;
+function principleNum(name) {
+  if (!_PNUM) { _PNUM = {}; PRINCIPLES.forEach(p => { _PNUM[_pk(p.name)] = p.num; }); }
+  return _PNUM[_pk(name)] || null;
+}
+
+// For each principle: how many perspectives invoke it, and how many place it under strain
+function ringState(d) {
+  const st = {};
+  (d && d.perspectives || []).forEach(p => {
+    new Set((p.principles_invoked || []).map(principleNum).filter(Boolean)).forEach(n => { (st[n] = st[n] || { inv: 0, str: 0 }).inv++; });
+    new Set((p.principles_violated || []).map(principleNum).filter(Boolean)).forEach(n => { (st[n] = st[n] || { inv: 0, str: 0 }).str++; });
+  });
+  return st;
+}
+
+function buildRing(opts) {
+  opts = opts || {};
+  const st = opts.state || null, mini = !!opts.mini;
+  const N = 11, C = 500, R = 388, nr = mini ? 58 : 46, f = n => n.toFixed(1);
+  const P = Array.from({ length: N }, (_, k) => { const a = (-90 + k * 360 / N) * Math.PI / 180; return [C + R * Math.cos(a), C + R * Math.sin(a)]; });
+  let o = `<svg class="ring-svg${mini ? ' ring-mini' : ''}${st ? ' ring-marked' : ''}" viewBox="${mini ? '24 24 952 952' : '40 40 920 920'}" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="The eleven principles around the meta-principle">`;
+  if (!mini) {
+    o += '<defs><filter id="ag-wob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.2" xChannelSelector="R" yChannelSelector="G"/></filter>'
+      + '<filter id="ag-wash0" x="-40%" y="-40%" width="180%" height="180%"><feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="80" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation="4"/></filter>'
+      + '<filter id="ag-wash1" x="-40%" y="-40%" width="180%" height="180%"><feTurbulence type="fractalNoise" baseFrequency="0.01" numOctaves="2" seed="31" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="74" xChannelSelector="G" yChannelSelector="R" result="d"/><feGaussianBlur in="d" stdDeviation="4"/></filter></defs>';
+    o += '<g class="ring-wash">' + RING_WASH.map(w => `<circle class="${w[3] === 's' ? 'w-stone' : 'w-amber'}" cx="${w[0]}" cy="${w[1]}" r="${w[2]}" filter="url(#ag-wash${w[4]})"/>`).join('') + '</g>';
+  }
+  o += `<g class="ring-ink"${mini ? '' : ' filter="url(#ag-wob)"'} fill="none" stroke="currentColor" stroke-linecap="round">`;
+  for (let k = 0; k < N; k++) { const a = P[k], b = P[(k + 4) % N]; o += `<line x1="${f(a[0])}" y1="${f(a[1])}" x2="${f(b[0])}" y2="${f(b[1])}" stroke-width="1.5" opacity="0.8"/>`; }
+  for (let k = 0; k < N; k++) { const a = P[k], b = P[(k + 3) % N]; o += `<line x1="${f(a[0])}" y1="${f(a[1])}" x2="${f(b[0])}" y2="${f(b[1])}" stroke-width="1.2" stroke-dasharray="9 8" opacity="0.6"/>`; }
+  o += `<circle cx="${C}" cy="${C}" r="${R}" stroke-width="2.6"/>`;
+  if (!mini) o += `<circle cx="${C}" cy="${C}" r="${R + 13}" stroke-width="0.9" opacity="0.45" stroke-dasharray="120 26 60 40"/>`;
+  o += '</g>';
+  const node = (num, name, x, y, r, text) => {
+    const c = st && st[num] || { inv: 0, str: 0 };
+    const cls = 'ring-node' + (c.inv ? ' inv-' + Math.min(c.inv, 3) : '') + (c.str ? ' str-' + Math.min(c.str, 3) : '');
+    const label = (text ? num + ' ' : 'The meta-principle: ') + name + (st ? `. Invoked by ${c.inv}, under strain in ${c.str}` : '');
+    const act = mini ? `showPrincipleTip(event,'${name}')` : `focusPrinciple('${num}')`;
+    return `<g class="${cls}" data-num="${num}" role="${mini ? 'button' : 'link'}" tabindex="0" aria-label="${esc(label)}" onclick="${act}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();${act}}">`
+      + `<title>${esc(label)}</title><circle class="s" cx="${f(x)}" cy="${f(y)}" r="${r + 10}"/><circle class="o" cx="${f(x)}" cy="${f(y)}" r="${r}"/><circle class="f" cx="${f(x)}" cy="${f(y)}" r="${r}"/>`
+      + (text ? `<circle class="i" cx="${f(x)}" cy="${f(y)}" r="${r - 8}"/><text x="${f(x)}" y="${f(y + (mini ? 13.5 : 10.5))}" text-anchor="middle">${text}</text>` : '') + '</g>';
+  };
+  o += node('M', 'Preparedness to Be Wrong', C, C, mini ? 84 : 74, '');
+  PRINCIPLES.filter(p => p.num !== 'M').forEach((p, k) => { o += node(p.num, p.name, P[k][0], P[k][1], nr, p.num); });
+  return o + '</svg>';
+}
+
+// Inside a discourse: the small ring, with the principles in play listed beside it
+function ringSection(d) {
+  const st = ringState(d);
+  const order = PRINCIPLES.map(p => p.num).filter(n => st[n]);
+  if (!order.length) return '';
+  const tags = (key, cls) => order.filter(n => st[n][key]).map(n => {
+    const p = PRINCIPLES.find(q => q.num === n);
+    return `<span class="principle-tag${cls}" onclick="showPrincipleTip(event,'${p.name}')">${p.num === 'M' ? '' : p.num + ' '}${esc(p.name)}${st[n][key] > 1 ? ' \u00d7' + st[n][key] : ''}</span>`;
+  }).join('');
+  const inv = tags('inv', ''), str = tags('str', ' violated');
+  return `<div class="discourse-section ring-section">
+    <div class="discourse-section-title">Principles in play</div>
+    <div class="ring-play">
+      <div class="ring-play-fig">${buildRing({ mini: true, state: st })}</div>
+      <div class="ring-play-key">
+        <p class="ring-key-line"><svg class="ring-sw" viewBox="0 0 24 24" aria-hidden="true"><circle class="sw-fill" cx="12" cy="12" r="9"/><circle class="sw-line" cx="12" cy="12" r="9"/></svg>Filled: a perspective invokes this principle. A deeper fill means more of them do.</p>
+        <p class="ring-key-line"><svg class="ring-sw" viewBox="0 0 24 24" aria-hidden="true"><circle class="sw-ring" cx="12" cy="12" r="9"/><circle class="sw-line" cx="12" cy="12" r="6"/></svg>Ringed: a perspective places it under strain.</p>
+        ${inv ? `<div class="perspective-detail-label">Invoked</div><div class="principle-tags">${inv}</div>` : ''}
+        ${str ? `<div class="perspective-detail-label">Under strain</div><div class="principle-tags">${str}</div>` : ''}
+        <p class="ring-key-note">The numbers are the principles' numbers. Select one, or a name, to see what it means.</p>
+      </div>
+    </div>
+  </div>`;
+}
+
+// The large ring on the Principles tab. After a discourse it carries that discourse's marks.
+function updatePrinciplesRing() {
+  const box = document.getElementById('principlesRing'), cap = document.getElementById('principlesRingCap');
+  if (!box) return;
+  const d = window._ringDiscourse;
+  const st = d && !d._parseError ? ringState(d) : null;
+  const has = !!(st && Object.keys(st).length);
+  box.innerHTML = buildRing({ state: has ? st : null });
+  if (cap) cap.innerHTML = 'Eleven principles around an open centre, which is the meta-principle. Select a number to read it.'
+    + (has ? `<span class="ring-cap-marked">Marked for the discourse you last opened, <em>${esc(d.title)}</em>. Filled means invoked; ringed means under strain. <button type="button" class="ring-clear" onclick="window._ringDiscourse=null;updatePrinciplesRing()">Clear the marks</button></span>` : '');
+}
+
 // The ring on the Principles tab: go to a principle's entry and mark it briefly
 function focusPrinciple(num) {
   const row = document.getElementById('pr-' + num);
@@ -1749,12 +1861,12 @@ function focusPrinciple(num) {
 // ============================================================
 function renderExamples() {
   const container = document.getElementById('exampleCards');
-  container.innerHTML = EXAMPLES.map((ex, i) => `
+  container.innerHTML = '<div class="grid-2">' + EXAMPLES.map((ex, i) => `
     <div class="example-card" onclick="showExample(${i})">
       <div class="example-card-title">${ex.discourse.title}</div>
       <div class="example-card-desc">${ex.topic}</div>
     </div>
-  `).join('') + '<div id="exampleDiscourseArea"></div>';
+  `).join('') + '</div><div id="exampleDiscourseArea"></div>';
 }
 
 function showExample(index) {
@@ -1900,8 +2012,11 @@ function renderDiscourse(d) {
     <button class="plain-btn" onclick="generatePlainEnglish()">I don't have time — just give me the plain English</button>
   </div>`;
 
+  html += ringSection(d);
+
   html += '<div class="discourse-section">';
   html += '<div class="discourse-section-title">Perspectives</div>';
+  html += '<div class="grid-2">';
   (d.perspectives || []).forEach((p, i) => {
     html += `<div class="perspective">
       <div class="perspective-name">${esc(p.name)}</div>
@@ -1925,11 +2040,12 @@ function renderDiscourse(d) {
       ${i === 0 ? `<div class="tag-note">Observations through the Principles — an initial view only, and not the full framework</div>` : ''}
     </div>`;
   });
-  html += '</div>';
+  html += '</div></div>';
 
   if (d.confrontations?.length) {
     html += '<div class="discourse-section">';
     html += '<div class="discourse-section-title">Confrontations</div>';
+    html += '<div class="grid-2">';
     d.confrontations.forEach(c => {
       html += `<div class="confrontation">
         <div class="confrontation-between">${esc((c.between || []).join(' ◆ '))}</div>
@@ -1937,28 +2053,30 @@ function renderDiscourse(d) {
         <div class="confrontation-exposes">${esc(c.what_each_exposes)}</div>
       </div>`;
     });
-    html += '</div>';
+    html += '</div></div>';
   }
 
   if (d.unresolved_tensions?.length) {
     html += '<div class="discourse-section">';
     html += '<div class="discourse-section-title">Unresolved Tensions</div>';
+    html += '<div class="grid-2 grid-tight">';
     d.unresolved_tensions.forEach(t => {
       html += `<div class="tension-item">${esc(t)}</div>`;
     });
-    html += '</div>';
+    html += '</div></div>';
   }
 
   if (d.principles_under_pressure?.length) {
     html += '<div class="discourse-section">';
     html += '<div class="discourse-section-title">Principles Under Pressure</div>';
+    html += '<div class="grid-2">';
     d.principles_under_pressure.forEach(p => {
       html += `<div class="pressure-item">
         <div class="pressure-principle">${esc(p.principle)}</div>
         <div class="pressure-text">${esc(p.pressure)}</div>
       </div>`;
     });
-    html += '</div>';
+    html += '</div></div>';
   }
 
   html += '<div class="discourse-section">';
@@ -2005,6 +2123,8 @@ function renderDiscourse(d) {
 
   html += '</div>';
   window._currentDiscourse = d;
+  window._ringDiscourse = d;
+  updatePrinciplesRing();
   return html;
 }
 
@@ -2092,6 +2212,7 @@ function showToast(msg) {
 // ============================================================
 initVersion();
 renderPrinciples();
+updatePrinciplesRing();
 renderExamples();
 initPrincipleMap();
 </script>

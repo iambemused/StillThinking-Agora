@@ -1,6 +1,46 @@
+// 20261220 The Agora v 02.02-a
+// The model to use, newest first. If the first is refused as unknown, the next is tried.
+// Set AGORA_MODEL in Vercel's environment variables to choose a different one without changing this file.
+const MODELS = [process.env.AGORA_MODEL, 'claude-sonnet-5-5', 'claude-sonnet-5'].filter((m, i, a) => m && a.indexOf(m) === i);
+
+async function callClaude(apiKey, body) {
+  let response;
+  for (const model of MODELS) {
+    response = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'x-api-key': apiKey,
+        'anthropic-version': '2023-06-01',
+      },
+      body: JSON.stringify({ model, ...body }),
+    });
+    // 400 and 404 are how an unknown or unsupported model is refused; anything else is final
+    if (response.ok || (response.status !== 400 && response.status !== 404)) return response;
+    console.error('Model refused:', model, response.status);
+  }
+  return response;
+}
+
+// Only the Agora's own pages may call this from a browser. A request that names another site as its origin is refused.
+function originAllowed(req) {
+  const origin = req.headers.origin;
+  if (!origin) return true;
+  let host;
+  try { host = new URL(origin).host.toLowerCase(); } catch (e) { return false; }
+  const own = [req.headers.host, req.headers['x-forwarded-host']].filter(Boolean).map(h => String(h).toLowerCase());
+  return own.includes(host) || host === 'still-thinking-agora.vercel.app' || /^still-thinking-agora-[a-z0-9-]+\.vercel\.app$/.test(host);
+}
+
 export default async function handler(req, res) {
   // CORS headers
-  res.setHeader('Access-Control-Allow-Origin', '*');
+  if (!originAllowed(req)) {
+    return res.status(403).json({ error: 'The Agora can only be used from its own pages.' });
+  }
+  if (req.headers.origin) {
+    res.setHeader('Access-Control-Allow-Origin', req.headers.origin);
+    res.setHeader('Vary', 'Origin');
+  }
   res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
 
@@ -63,18 +103,9 @@ Rules:
 Here is the discourse:
 ${JSON.stringify(discourse, null, 2)}`;
 
-      const response = await fetch('https://api.anthropic.com/v1/messages', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'x-api-key': apiKey,
-          'anthropic-version': '2023-06-01',
-        },
-        body: JSON.stringify({
-          model: 'claude-sonnet-5',
-          max_tokens: 3000,
-          messages: [{ role: 'user', content: prompt }],
-        }),
+      const response = await callClaude(apiKey, {
+        max_tokens: 6000,
+        messages: [{ role: 'user', content: prompt }],
       });
 
       if (!response.ok) {
@@ -94,19 +125,10 @@ ${JSON.stringify(discourse, null, 2)}`;
     const systemPrompt = buildSystemPrompt();
     const userPrompt = `Generate an Agora discourse on the following topic:\n\n"${topic}"\n\nRemember: genuine contention, not performative balance. Each perspective should be the strongest version of itself. Identify where the eleven principles support, constrain, or conflict with each position. Respond with valid JSON only — no markdown fences, no preamble.`;
 
-    const response = await fetch('https://api.anthropic.com/v1/messages', {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'x-api-key': apiKey,
-        'anthropic-version': '2023-06-01',
-      },
-      body: JSON.stringify({
-        model: 'claude-sonnet-5',
-        max_tokens: 8000,
-        system: systemPrompt,
-        messages: [{ role: 'user', content: userPrompt }],
-      }),
+    const response = await callClaude(apiKey, {
+      max_tokens: 12000,
+      system: systemPrompt,
+      messages: [{ role: 'user', content: userPrompt }],
     });
 
     if (!response.ok) {
