@@ -1173,6 +1173,10 @@
     .site-title { font-size: 2.3rem; letter-spacing: 0.01em; color: var(--text-primary); }
     .site-subtitle { letter-spacing: 0; padding-left: 0; margin-top: 8px; }
     .discourse-title { font-weight: 400; }
+    /* Small amber text on paper needs the darker amber to stay readable */
+    [data-theme="light"] .principle-tag { color: var(--amber); border-color: rgba(122,92,24,0.28); }
+    [data-theme="light"] .principle-tag.violated { color: var(--rose); border-color: rgba(155,59,47,0.3); }
+    [data-theme="light"] .settings-row-badge { color: var(--amber); }
     [data-theme="light"] .generate-btn { border-color: var(--amber-dim); color: var(--amber); }
 
     /* The page sits in its own layer, so each figure carries the paper colour for its drawing to blend with. */
