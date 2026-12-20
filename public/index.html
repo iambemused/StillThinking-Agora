@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 20261220 The Agora v 02.02-a -->
+<!-- 20261220 The Agora v 02.03-a -->
 <html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
@@ -1224,19 +1224,17 @@
        READABILITY AND WIDTH (v 02.02-a)
        Text sizes above were raised throughout: running text about 1rem in Georgia, labels no smaller than 0.72rem.
     ============================================================ */
-    .container { max-width: 1120px; padding: 0 32px; }
+    .container { max-width: 1200px; padding: 0 32px; }
     .intro p, .principle-desc, .perspective-detail-text, .pressure-text, .tension-item, .where-next-link-desc,
     .example-card-desc, .settings-row-desc, .section-descriptor { line-height: 1.75; }
     [data-theme="light"] .intro p, [data-theme="light"] .perspective-detail-text, [data-theme="light"] .pressure-text,
     [data-theme="light"] .tension-item, [data-theme="light"] .principle-desc, [data-theme="light"] .confrontation-exposes { color: var(--text-secondary); }
-    .section-descriptor { font-style: normal; max-width: 52em; }
-    .discourse-title, .discourse-framing { max-width: 46em; }
+    .section-descriptor { font-style: normal; }
     .confrontation-exposes { font-style: normal; margin-top: 12px; }
     .confrontation-exposes::before { content: 'What each exposes'; display: block; font-family: 'Courier New', Courier, monospace; font-size: 0.73rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-label); margin-bottom: 4px; }
     .topic-input { min-height: 120px; }
     .principle-number { font-size: 0.8rem; min-width: 30px; padding-top: 4px; }
-    #tab-principles .principles-section > p, .examples-section > p, #tab-settings .intro { max-width: 46em; }
-    .intro p { max-width: 46em; }
+    .intro p { max-width: none; }
 
     .grid-2 { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
     .grid-2 > * { margin-bottom: 0; }
@@ -1271,22 +1269,61 @@
     .about-side > div { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); }
 
     @media (min-width: 960px) {
-      .enter-top { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 56px; align-items: center; padding-top: 12px; }
-      .enter-top .intro { order: 1; }
-      .enter-top .fig-hero { order: 2; max-width: none; margin: 0; }
-      .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-      .synthesis-text, .plain-english-body { column-count: 2; column-gap: 48px; }
-      .plain-english-body p { break-inside: avoid; }
-      .principles-layout { display: grid; grid-template-columns: 400px minmax(0, 1fr); gap: 56px; align-items: start; }
-      .principles-layout .fig-ring { position: sticky; top: 24px; max-width: none; margin: 0; }
       .ring-play { flex-direction: row; gap: 36px; padding: 26px 30px; }
       .ring-play-fig { width: 300px; }
-      .about-cols { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 64px; align-items: start; }
-      .about-side > div:first-child { margin-top: 0; padding-top: 0; border-top: none; }
     }
     @media (max-width: 600px) {
       .container { padding: 0 20px; }
     }
+
+    /* ============================================================
+       FORMAT MATCHED TO THE PRINCIPLES PAGE (v 02.03-a)
+       One column of text across the page. Section headings, entries and panels follow
+       stillthinking.org/principles: Georgia headings with a rule beneath, entries marked by a
+       coloured rule at the left, cream panels only for what stands apart.
+    ============================================================ */
+    body { color: var(--text-primary); }
+    .intro p, .plain-english-body p, .synthesis-text, .perspective-position, .confrontation-clash { font-size: 1.02rem; line-height: 1.8; }
+    .perspective-detail-text, .pressure-text, .tension-item, .principle-desc, .confrontation-exposes, .section-descriptor { font-size: 0.98rem; line-height: 1.8; }
+    .intro p { margin-bottom: 1.3em; }
+
+    .section-label, .discourse-section-title, .where-next-title, .plain-english-title {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 1.5rem;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      text-transform: none;
+      color: var(--text-primary);
+      margin: 1.6em 0 0.9em;
+      padding-bottom: 0.35em;
+      border-bottom: 1px solid var(--border);
+    }
+    .about-side .section-label, .settings-group-label { margin-top: 0; }
+    .discourse-title { font-size: 1.9rem; }
+    .discourse-framing { font-size: 1.02rem; }
+
+    .fig-hero { max-width: 520px; margin: 1.2em auto 0.6em; }
+    .fig-ring { max-width: 500px; margin: 0.6em auto 2em; }
+    .grid-2, .grid-2.grid-tight { display: block; }
+    .grid-2 > * { margin-bottom: 0; }
+
+    .perspective, .confrontation, .pressure-item {
+      background: transparent;
+      border: none;
+      border-left: 3px solid var(--amber-dim);
+      border-radius: 0;
+      padding: 0 0 0 1.4em;
+      margin: 0 0 2.4em;
+    }
+    .confrontation { border-left-color: var(--rose); }
+    .pressure-item { border-left-color: var(--emerald); margin-bottom: 1.8em; }
+    .perspective:hover { border-color: var(--amber-dim); }
+    .perspective-name, .pressure-principle { font-size: 1.12rem; font-weight: 700; color: var(--text-primary); }
+    .confrontation-between { font-size: 0.8rem; }
+    .example-card { margin-bottom: 12px; }
+    .synthesis { background: var(--bg-surface); border: 1px solid var(--border); padding: 1.6em 2em; }
+    .about-side > div { margin-top: 2.4em; padding-top: 0; border-top: none; }
+    .footer-legal { margin-top: 5px; }
   </style>
 </head>
 <body>
@@ -1330,12 +1367,12 @@
   <!-- TAB: ENTER -->
   <div id="tab-enter" class="tab-content">
     <div class="enter-top">
-      <figure class="fig fig-hero"><img class="art" src="img/agora-stoa.webp" width="800" height="600" alt="Ink sketch of a classical stoa with small groups of people seated on its steps, talking."></figure>
       <div class="intro">
         <p>The Agora is a tool for thinking about things that resist easy answers. You bring a question, a claim, a policy, a belief — anything contested — and the Agora generates a structured discourse where competing perspectives genuinely contend with each other.</p>
         <p>This is not "both sides" journalism. The Agora assembles a set of <strong>named voices</strong> — each representing a distinct position on your topic, argued at full strength. Names like <em>The Infrastructure Realist</em> or <em>The Humanitarian Universalist</em> are positions, not people. Each argues its <strong>strongest case</strong>, exposes weaknesses in the others, and identifies where fundamental principles collide. The goal is not resolution. The goal is <strong>clarity about what the real disagreements actually are</strong>.</p>
         <p>The discourse is shaped by <strong>eleven philosophical principles</strong> — a framework for examining how we think, not what to think.</p>
       </div>
+      <figure class="fig fig-hero"><img class="art" src="img/agora-stoa.webp" width="800" height="600" alt="Ink sketch of a classical stoa with small groups of people seated on its steps, talking."></figure>
     </div>
 
     <div class="input-section">
@@ -1408,6 +1445,7 @@
         <p style="font-family:'Courier New',Courier,monospace; font-size:0.91rem; color:var(--text-secondary);">The Agora <span id="versionDisplay"></span></p>
         <p style="font-size:0.94rem; color:var(--text-secondary); margin-top:8px;">Framework: StillThinking Philosophical Principles v2.0 — eleven principles governed by the meta-principle of Preparedness to Be Wrong.</p>
         <div style="margin-top:12px; font-size:0.9rem; color:var(--text-muted);">
+          <div style="margin-bottom:4px;">2.3.0 — Set out like the Principles page on stillthinking.org: one column, the same headings and entries. One notice on permitted use, the same across the StillThinking sites.</div>
           <div style="margin-bottom:4px;">2.2.0 — Larger, darker text on a white page; wider layout on a computer screen; the ring now shows which principles each discourse invokes and strains.</div>
           <div style="margin-bottom:4px;">2.1.0 — Brought into the stillthinking.org design: paper palette by default, the site's typefaces, drawings, and the eleven-point ring on the Principles tab.</div>
           <div style="margin-bottom:4px;">2.0.1 — Initial public release. Theme toggle, plain English summary, direct API integration.</div>
@@ -1416,8 +1454,8 @@
 
       <div style="margin-top:32px; padding-top:28px; border-top:1px solid var(--border);">
         <div class="section-label">Copyright &amp; Use</div>
-        <p style="font-size:1rem; color:var(--text-secondary);">The <strong style="color:var(--text-primary)">StillThinking framework</strong> — including the eleven principles, the meta-principle of Preparedness to Be Wrong, and the broader philosophical architecture — is original intellectual work developed by Michael O'Hara over many years. It is the property of StillThinking.org and is not to be reproduced, adapted, commercialised, or published in any form without written permission.</p>
-        <p style="font-size:1rem; color:var(--text-secondary);">The <strong style="color:var(--text-primary)">Agora tool</strong> is an expression of that framework. You are welcome to use it freely for personal reflection, research, and education. You are not welcome to fork, replicate, or commercialise this tool or the framework it embodies.</p>
+        <p style="font-size:1rem; color:var(--text-secondary);">The <strong style="color:var(--text-primary)">StillThinking framework</strong> — including the eleven principles, the meta-principle of Preparedness to Be Wrong, and the broader philosophical architecture — is original intellectual work developed by Michael O'Hara over many years. The <strong style="color:var(--text-primary)">Agora tool</strong> is an expression of that framework.</p>
+        <p style="font-size:1rem; color:var(--text-secondary);">Both are free for personal use, study and teaching, with credit. Commercial use, republication or adaptation of the framework or the tool requires written permission.</p>
         <p style="font-size:1rem; color:var(--text-secondary);">Discourse output generated through this tool belongs to you. The framework and the tool do not.</p>
         <p style="margin-top:12px; font-size:0.9rem; color:var(--text-muted);">© Michael O'Hara / StillThinking.org. All rights reserved.</p>
       </div>
@@ -1484,7 +1522,8 @@
   <footer>
     <p class="footer-links"><a href="https://www.stillthinking.org/">stillthinking.org</a><a href="https://www.stillthinking.org/principles/">The Principles</a><a href="https://stillthinking-five-questions.netlify.app">Five questions</a></p>
     <p>The Agora — <a href="https://stillthinking.org">stillthinking.org</a> &nbsp;·&nbsp; <span id="footerVersion" style="color:var(--text-muted)"></span></p>
-    <p style="margin-top:5px;">Discourse engine powered by Anthropic's Claude. StillThinking framework &amp; Agora © Michael O'Hara / <a href="https://stillthinking.org">stillthinking.org</a>. All rights reserved.</p>
+    <p style="margin-top:5px;">Discourse engine powered by Anthropic's Claude.</p>
+    <p class="footer-legal">© Michael O'Hara / <a href="https://www.stillthinking.org/">StillThinking.org</a>. Free for personal use, study and teaching, with credit. Commercial use, republication or adaptation requires written permission.</p>
   </footer>
 </div>
 
@@ -1498,7 +1537,7 @@
 // ============================================================
 // VERSION
 // ============================================================
-const VERSION = '2.2.0';
+const VERSION = '2.3.0';
 function initVersion() {
   ['versionDisplay','versionDisplaySettings'].forEach(id => {
     const el = document.getElementById(id);

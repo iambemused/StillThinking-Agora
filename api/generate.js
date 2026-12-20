@@ -1,4 +1,4 @@
-// 20261220 The Agora v 02.02-a
+// 20261220 The Agora v 02.03-a
 // The model to use, newest first. If the first is refused as unknown, the next is tried.
 // Set AGORA_MODEL in Vercel's environment variables to choose a different one without changing this file.
 const MODELS = [process.env.AGORA_MODEL, 'claude-sonnet-5-5', 'claude-sonnet-5'].filter((m, i, a) => m && a.indexOf(m) === i);
